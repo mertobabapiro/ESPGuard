@@ -12,9 +12,11 @@ Paper, Java 21 or newer, and PacketEvents 2.13.0. The BuiltByBit listing reports
 
 ## Installation
 
-Download the v1.5 JAR from Releases, install PacketEvents 2.13.0 and place both JARs in the server's plugins folder. Start the server and configure enabled worlds, visibility depths and language in ESPGuard's configuration.
+Download `ESPGuard-v1.5-DRM-Free.jar` from [Releases](https://github.com/mertobabapiro/ESPGuard/releases/tag/v1.5). Install PacketEvents 2.13.0 and place both JARs in the server's plugins folder. Start the server and configure enabled worlds, visibility depths and language.
 
-The BuiltByBit edition includes a personal license in its download. The standalone JAR in this repository contains a license placeholder; its activation outside BuiltByBit has not been verified. For a personalized download and support, see the [BuiltByBit listing](https://builtbybit.com/resources/espguard-anti-esp-freecam-protection.132185/). Do not share personal license keys.
+The bundled INSTALL.txt says no key, account or external license service is required. This build has not been runtime-tested here.
+
+The earlier `ESPGuard-v1.5-unobfuscated.jar` is a different build containing BuiltByBit license placeholders. Its activation outside BuiltByBit has not been verified; it remains as a legacy asset.
 
 ## Scope
 
