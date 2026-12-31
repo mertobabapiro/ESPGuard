@@ -12,7 +12,7 @@ Paper, Java 21 or newer, and PacketEvents 2.13.0. The BuiltByBit listing reports
 
 ## Installation
 
-Download `ESPGuard-v1.5-DRM-Free.jar` from [Releases](https://github.com/mertobabapiro/ESPGuard/releases/tag/v1.5). Install PacketEvents 2.13.0 and place both JARs in the server's plugins folder. Start the server and configure enabled worlds, visibility depths and language.
+Download `ESPGuard-v1.5-DRM-Free.jar` from [Releases](https://github.com/nemrdev/ESPGuard/releases/tag/v1.5). Install PacketEvents 2.13.0 and place both JARs in the server's plugins folder. Start the server and configure enabled worlds, visibility depths and language.
 
 The bundled INSTALL.txt says no key, account or external license service is required. This build has not been runtime-tested here.
 
